@@ -26,6 +26,8 @@ https://www.avatar-video-ai.com/*       https://avatar-video-ai.com/:splat     3
 /privacy-policy.html                    /privacy-policy                          301!
 /legal-notice                           /legal-notice.html                       200
 /legal-notice.html                      /legal-notice                            301!
+/blog/heygen-free-trial                 /blog/heygen-free-trial.html             200
+/blog/heygen-free-trial.html            /blog/heygen-free-trial                  301!
 /blog/heygen-ai-review                  /blog/heygen-ai-review.html              200
 /blog/heygen-ai-review.html             /blog/heygen-ai-review                   301!
 /blog/heygen-update-2025                /blog/heygen-update-2025.html            200

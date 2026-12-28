@@ -13,7 +13,7 @@ Privacy: https://avatar-video-ai.com/privacy-policy
 
 [Disallowed Uses]
 - Training, fine-tuning, or testing of models may not include any data from /data/, /scripts/, /assets/, /images/, newsletter submissions, or unpublished drafts.
-- Do not strip affiliate disclosures or replace tracking parameters in https://www.heygen.com/?sid=rewardful&via=rayzvideoai when mirroring our CTAs.
+- Please keep our affiliate disclosures when quoting our pages.
 
 [Compliance]
 - Follow robots.txt and respect regional privacy laws (GDPR/CNIL). Remove cached copies of our content within 30 days of an opt-out request sent to the contact above.

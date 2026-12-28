@@ -562,3 +562,5 @@ html.nav-open { overflow: hidden; }               /* bloque le scroll quand le m
 .is-success input { border-color: var(--success) !important; }
 .form-note.error { color: var(--danger); }
 .form-note.success { color: var(--success); }
+@media (max-width:480px){h1,h2,h3{overflow-wrap:break-word;hyphens:auto}}
+@media (max-width:360px){main,main h1,main h2,main h3{overflow-wrap:anywhere}}
