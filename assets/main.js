@@ -133,7 +133,7 @@
   }
 
   // Public consent manager
-  window.consentManager = {
+  document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('[data-cookie-open]'))window.consentManager.open();});window.consentManager = {
     acceptAnalytics(){
       hideConsentBanner();
       saveConsent(true);
