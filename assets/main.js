@@ -158,18 +158,16 @@
     // If consent already stored and not forcing, do nothing
     if (!force && readConsent()) return;
 
-    const isFR = isFrench;
+    const lg=(/^\/(fr|es|de)\//.exec(location.pathname)||[0,'en'])[1];
     container.innerHTML = `
       <div role="dialog" aria-labelledby="cmp-title" aria-describedby="cmp-desc">
-        <h2 id="cmp-title" class="tiny" style="margin:0 0 6px 0;">${isFR ? 'Respect de votre vie privée' : 'Your privacy'}</h2>
+        <h2 id="cmp-title" class="tiny" style="margin:0 0 6px 0;">${({"fr":"Respect de votre vie privée","en":"Your privacy","es":"Su privacidad","de":"Ihre Privatsphäre"})[lg]}</h2>
         <p id="cmp-desc" class="tiny" style="margin:0 0 10px 0;">
-          ${isFR
-            ? `Nous utilisons uniquement des cookies nécessaires. L’analyse (Google Analytics 4) n’est chargée qu’après votre accord.`
-            : `We only use necessary cookies. Analytics (Google Analytics 4) loads only if you agree.`}
+          ${({"fr":"Nous utilisons uniquement des cookies nécessaires. L’analyse (Google Analytics 4) n’est chargée qu’après votre accord.","en":"We only use necessary cookies. Analytics (Google Analytics 4) loads only if you agree.","es":"Solo usamos cookies necesarias. El análisis (Google Analytics 4) se carga solo si usted acepta.","de":"Wir verwenden nur notwendige Cookies. Die Analyse (Google Analytics 4) wird erst nach Ihrer Zustimmung geladen."})[lg]}
         </p>
         <div class="consent-actions">
-          <button class="btn btn-outline" data-cmp="reject">${isFR ? 'Tout refuser' : 'Reject'}</button>
-          <button class="btn btn-primary" data-cmp="accept">${isFR ? 'Accepter l’analyse' : 'Accept analytics'}</button>
+          <button class="btn btn-primary" data-cmp="reject">${({"fr":"Tout refuser","en":"Reject","es":"Rechazar","de":"Ablehnen"})[lg]}</button>
+          <button class="btn btn-primary" data-cmp="accept">${({"fr":"Accepter l’analyse","en":"Accept analytics","es":"Aceptar el análisis","de":"Analyse akzeptieren"})[lg]}</button>
         </div>
       </div>
     `;
