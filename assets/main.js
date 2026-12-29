@@ -322,10 +322,6 @@
     const items = qsa('.yt-lite');
     if (!items.length) return;
 
-    function thumbUrl(id) {
-      // hqdefault is OK; sddefault/maxres sometimes blocked; nocookie still uses i.ytimg.com
-      return `https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`;
-    }
     function createIframe(id, title) {
       const lang = isFrench ? 'fr' : 'en';
       const iframe = document.createElement('iframe');
@@ -358,12 +354,6 @@
       const title = box.getAttribute('data-title') || '';
       if (!id) return;
 
-      // Set background thumbnail
-      const url = thumbUrl(id);
-      box.style.backgroundImage = `url("${url}")`;
-      box.style.backgroundSize = 'cover';
-      box.style.backgroundPosition = 'center';
-
       const playBtn = qs('.yt-play', box);
       on(playBtn || box, 'click', () => {
         // Send start event
@@ -373,6 +363,7 @@
         const iframe = createIframe(id, title);
         box.innerHTML = ''; // clear play overlay
         box.appendChild(iframe);
+        iframe.focus({preventScroll:true});
 
         // Hook completion with YouTube API
         loadYTApi(() => {
